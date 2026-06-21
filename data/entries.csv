@@ -1,0 +1,7 @@
+timestamp,entry_type,name,phoneNumber,category,details
+2026-06-21T08:44:48.875256+00:00,order,Test User,9999999999,petrol,"Fuel: petrol; Quantity: 900; Delivery: Rohtak"
+2026-06-21T08:48:48.640906+00:00,order,Walk-in customer,,petrol,Fuel: petrol; Quantity: Above Rs. 800; Delivery: Rohtak and nearby 40 km range
+2026-06-21T08:50:47.048781+00:00,order,a,b,petrol,Fuel: petrol; Quantity: 900; Delivery: Rohtak
+2026-06-21T08:52:22.969788+00:00,career,Walk-in applicant,9257473483,Commercial Support,Profession: Commercial Support; Experience: 3
+2026-06-21T08:52:59.415429+00:00,career,Jewhunter,9257473483,Commercial Support,Profession: Commercial Support; Experience: 3
+2026-06-21T08:53:26.782744+00:00,order,Walk-in customer,,petrol,Fuel: petrol; Quantity: Above Rs. 800; Delivery: Rohtak and nearby 40 km range
